@@ -3,7 +3,6 @@
 A Google Colab project that builds a time series forecasting model for Apple's quarterly revenue using Multiple Linear Regression. The project demonstrates how to incorporate trend, seasonality, dummy variables, and interaction terms to improve forecasting accuracy.
 
 ---
-
 ## 🚀 Features
 
 - Import and clean quarterly financial data
